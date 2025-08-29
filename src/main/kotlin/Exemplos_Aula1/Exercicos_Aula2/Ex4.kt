@@ -31,19 +31,20 @@ fun main(){
 
 }*/
 //Itens no Carinho
-fun main(){
-val itensCarrinho = mapOf(
-    "Pão" to 10,
-    "Feijão" to 8,
-    "Farinha" to 12,
-    "Carne Moida" to 25
-)
+fun main() {
+    val itensCarrinho = mapOf(
+        "Pão" to 10,
+        "Feijão" to 8,
+        "Farinha" to 12,
+        "Carne Moida" to 25
+    )
 
-   for ((Item,Valor) in itensCarrinho){
-       println("Item: $Item,Preço: R$Valor")
-   }
-
-
-
+    for ((Item, Valor) in itensCarrinho) {
+        println("Item: $Item,Preço: R$Valor")
+    }
 
 }
+
+
+
+
